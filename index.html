@@ -1,0 +1,1015 @@
+<!DOCTYPE html>
+<!--
+  ============================================================================
+  ENGLISH PATH — STUDY PLAN (WEEK 2)
+  Class 1: The World of English
+  ============================================================================
+  Estrutura (mesmo esquema do Study Plan da Week 1):
+    1) LIBRARY   — "Your Learning Journey": navegação entre todas as semanas
+    2) PROGRESS  — barra de progresso da semana atual
+    3) 5 DIAS    — Day 1 a Day 5 (sem nomes de dia da semana)
+    4) FOOTER    — contato + frase motivacional
+
+  Conteúdo baseado exclusivamente na Class 1: vocabulário moderno + países,
+  verbo to be afirmativo + pronomes + contrações, "Where are you from? /
+  I'm from...", pronúncia (nice to meet you, beautiful, thank you) e o
+  diálogo de apresentação (role-play) da aula.
+  ============================================================================
+-->
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>English Path — Study Plan | Week 2</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Parisienne&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+  /* ==========================================================================
+     TOKENS DE MARCA — English Path (idênticos ao template padrão)
+     ========================================================================== */
+  :root{
+    --navy: #0c1b3a;
+    --navy-2: #16295a;
+    --gold: #c9a24c;
+    --gold-light: #e8d9a6;
+    --cream: #fbf7ee;
+    --paper: #ffffff;
+    --ink: #23262f;
+    --muted: #6b7280;
+    --line: #e7e0cd;
+    --radius: 18px;
+    --shadow: 0 10px 30px rgba(12,27,58,0.08);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--cream);
+    color:var(--ink);
+    font-family:'Inter', sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;}
+  img{max-width:100%;}
+
+  /* ==========================================================================
+     CABEÇALHO (HERO)
+     ========================================================================== */
+  header.hero{
+    position:relative;
+    background:linear-gradient(160deg, var(--navy) 0%, var(--navy-2) 65%, var(--navy) 100%);
+    color:#fff;
+    padding:56px 24px 92px;
+    overflow:hidden;
+    text-align:center;
+  }
+  header.hero::before, header.hero::after{
+    content:"";
+    position:absolute;
+    border-radius:50%;
+    opacity:0.5;
+  }
+  header.hero::before{
+    width:340px;height:340px;
+    background:radial-gradient(circle, rgba(201,162,76,0.18) 0%, rgba(201,162,76,0) 70%);
+    top:-140px; left:-100px;
+  }
+  header.hero::after{
+    width:280px;height:280px;
+    background:radial-gradient(circle, rgba(201,162,76,0.16) 0%, rgba(201,162,76,0) 70%);
+    bottom:-120px; right:-80px;
+  }
+  .brand-eyebrow{
+    letter-spacing:0.3em;
+    text-transform:uppercase;
+    font-size:11px;
+    color:var(--gold-light);
+    margin-bottom:10px;
+  }
+  .brand-name{
+    font-family:'Playfair Display', serif;
+    font-weight:700;
+    font-size:clamp(34px, 6vw, 52px);
+    margin:0;
+    letter-spacing:0.01em;
+  }
+  .brand-by{
+    font-size:12px;
+    letter-spacing:0.28em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-top:6px;
+    font-weight:600;
+  }
+  .brand-tagline{
+    font-family:'Parisienne', cursive;
+    font-size:22px;
+    color:var(--gold-light);
+    margin-top:10px;
+  }
+  .hero-divider{
+    width:64px; height:2px;
+    background:var(--gold);
+    margin:26px auto;
+    border-radius:2px;
+  }
+  .hero-plan-title{
+    font-family:'Playfair Display', serif;
+    font-size:clamp(22px, 3.4vw, 30px);
+    margin:0 0 6px;
+  }
+  .hero-meta{
+    display:flex; gap:10px; justify-content:center; flex-wrap:wrap;
+    margin-top:14px;
+  }
+  .pill{
+    background:rgba(255,255,255,0.08);
+    border:1px solid rgba(201,162,76,0.45);
+    color:#fdf6e3;
+    padding:7px 16px;
+    border-radius:999px;
+    font-size:13px;
+    font-weight:500;
+    letter-spacing:0.02em;
+  }
+  .pill strong{color:var(--gold-light); font-weight:700;}
+
+  /* ==========================================================================
+     LIBRARY — "Your Learning Journey" (navegação entre semanas)
+     ========================================================================== */
+  .library-wrap{
+    max-width:760px;
+    margin:-46px auto 0;
+    padding:0 20px;
+    position:relative;
+    z-index:5;
+  }
+  .library-card-outer{
+    background:var(--paper);
+    border-radius:20px;
+    box-shadow:var(--shadow);
+    border:1px solid var(--line);
+    padding:22px 20px 24px;
+  }
+  .library-eyebrow{
+    font-size:11px;
+    letter-spacing:0.16em;
+    text-transform:uppercase;
+    color:var(--gold);
+    font-weight:700;
+    text-align:center;
+    margin:0 0 6px;
+  }
+  .library-title{
+    font-family:'Playfair Display', serif;
+    font-size:19px;
+    color:var(--navy);
+    text-align:center;
+    margin:0 0 18px;
+  }
+  .library-grid{
+    display:grid;
+    grid-template-columns:repeat(5, 1fr);
+    gap:12px;
+  }
+  @media (max-width:720px){
+    .library-grid{ grid-template-columns:repeat(3, 1fr); }
+  }
+  @media (max-width:480px){
+    .library-grid{ grid-template-columns:1fr; }
+  }
+
+  .lib-card{
+    display:block;
+    text-align:center;
+    background:var(--cream);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:16px 10px 14px;
+    text-decoration:none;
+    color:inherit;
+    transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+  }
+  .lib-badge{
+    width:36px; height:36px;
+    border-radius:50%;
+    background:var(--paper);
+    border:1px solid var(--gold-light);
+    display:flex; align-items:center; justify-content:center;
+    font-size:17px;
+    margin:0 auto 8px;
+  }
+  .lib-week{
+    font-family:'Playfair Display', serif;
+    font-weight:700;
+    font-size:14.5px;
+    color:var(--navy);
+    margin:0 0 3px;
+  }
+  .lib-title{
+    font-size:11.5px;
+    color:var(--ink);
+    line-height:1.35;
+    margin:0 0 8px;
+    min-height:30px;
+  }
+  .lib-status{
+    font-size:10px;
+    letter-spacing:0.05em;
+    text-transform:uppercase;
+    font-weight:700;
+    margin:0;
+  }
+
+  /* Semana já concluída — clicável, tom navy */
+  .lib-card.lib-completed{ border-color:#c9d6ea; cursor:pointer; }
+  .lib-card.lib-completed .lib-status{ color:var(--navy-2); }
+  .lib-card.lib-completed:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 20px rgba(12,27,58,0.12);
+    border-color:var(--navy-2);
+  }
+
+  /* Semana atual — destaque dourado com leve pulso */
+  .lib-card.lib-current{
+    background:linear-gradient(160deg, #fff 0%, var(--gold-light) 220%);
+    border:2px solid var(--gold);
+    cursor:pointer;
+    animation:goldPulse 2.6s ease-in-out infinite;
+  }
+  .lib-card.lib-current .lib-status{ color:var(--gold); }
+  .lib-card.lib-current:hover{
+    transform:translateY(-3px);
+    box-shadow:0 12px 24px rgba(201,162,76,0.28);
+  }
+  @keyframes goldPulse{
+    0%, 100%{ box-shadow:0 0 0 0 rgba(201,162,76,0.30); }
+    50%{ box-shadow:0 0 0 7px rgba(201,162,76,0); }
+  }
+
+  /* Semanas futuras — bloqueadas */
+  .lib-card.lib-locked{
+    opacity:0.55;
+    cursor:not-allowed;
+  }
+  .lib-card.lib-locked .lib-status{ color:var(--muted); }
+
+  /* ==========================================================================
+     BARRA DE PROGRESSO
+     ========================================================================== */
+  .progress-wrap{
+    max-width:760px;
+    margin:18px auto 0;
+    padding:0 20px;
+    position:relative;
+    z-index:5;
+  }
+  .progress-card{
+    background:var(--paper);
+    border-radius:16px;
+    box-shadow:var(--shadow);
+    padding:16px 20px;
+    display:flex;
+    align-items:center;
+    gap:16px;
+    border:1px solid var(--line);
+  }
+  .progress-label{
+    font-size:13px;
+    color:var(--muted);
+    white-space:nowrap;
+    font-weight:600;
+  }
+  .progress-track{
+    flex:1;
+    height:10px;
+    background:#f1ece0;
+    border-radius:999px;
+    overflow:hidden;
+  }
+  .progress-fill{
+    height:100%;
+    width:0%;
+    background:linear-gradient(90deg, var(--gold), var(--navy-2));
+    border-radius:999px;
+    transition:width .35s ease;
+  }
+  .progress-count{
+    font-size:13px;
+    font-weight:700;
+    color:var(--navy);
+    white-space:nowrap;
+  }
+
+  /* ==========================================================================
+     INTRODUÇÃO
+     ========================================================================== */
+  .intro{
+    max-width:700px;
+    margin:36px auto 8px;
+    padding:0 24px;
+    text-align:center;
+    color:var(--muted);
+    font-size:15px;
+    line-height:1.6;
+  }
+  .intro b{color:var(--navy);}
+
+  /* ==========================================================================
+     TRILHA (PATH) — 5 dias
+     ========================================================================== */
+  main.path{
+    max-width:760px;
+    margin:0 auto;
+    padding:40px 20px 20px;
+    position:relative;
+  }
+  main.path::before{
+    content:"";
+    position:absolute;
+    left:37px;
+    top:20px;
+    bottom:40px;
+    width:2px;
+    background:repeating-linear-gradient(to bottom, var(--gold) 0 8px, transparent 8px 16px);
+  }
+  @media (max-width:600px){
+    main.path::before{ left:27px; }
+  }
+
+  .day-card{
+    position:relative;
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+    margin:0 0 28px 68px;
+    padding:26px 24px 22px;
+  }
+  @media (max-width:600px){
+    .day-card{ margin-left:52px; padding:20px 16px 18px; }
+  }
+
+  .day-marker{
+    position:absolute;
+    left:-56px;
+    top:24px;
+    width:38px; height:38px;
+    border-radius:50%;
+    background:var(--navy);
+    border:3px solid var(--gold);
+    color:var(--gold-light);
+    font-family:'Playfair Display', serif;
+    font-weight:700;
+    font-size:16px;
+    display:flex; align-items:center; justify-content:center;
+    box-shadow:0 4px 10px rgba(12,27,58,0.25);
+  }
+  @media (max-width:600px){
+    .day-marker{ left:-46px; width:30px; height:30px; font-size:13px; }
+  }
+  .day-marker.finish{
+    background:var(--gold);
+    color:var(--navy);
+    border-color:var(--navy);
+  }
+
+  .day-head{
+    display:flex;
+    align-items:flex-start;
+    justify-content:space-between;
+    gap:14px;
+    flex-wrap:wrap;
+    border-bottom:1px dashed var(--line);
+    padding-bottom:14px;
+    margin-bottom:16px;
+  }
+  .day-title-group{display:flex; align-items:center; gap:10px;}
+  .day-icon{
+    width:34px; height:34px;
+    flex-shrink:0;
+    border-radius:10px;
+    background:var(--cream);
+    border:1px solid var(--gold-light);
+    display:flex; align-items:center; justify-content:center;
+  }
+  .day-icon svg{width:18px; height:18px;}
+  .day-name{
+    font-family:'Playfair Display', serif;
+    font-size:19px;
+    color:var(--navy);
+    margin:0;
+  }
+  .day-focus{
+    font-size:11.5px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--gold);
+    font-weight:700;
+    margin-top:2px;
+  }
+  .day-time{
+    font-size:12.5px;
+    color:var(--muted);
+    background:var(--cream);
+    border:1px solid var(--line);
+    padding:5px 12px;
+    border-radius:999px;
+    white-space:nowrap;
+    font-weight:600;
+  }
+
+  .day-objective{
+    font-size:14.5px;
+    color:var(--ink);
+    margin:0 0 18px;
+    line-height:1.55;
+  }
+  .day-objective b{color:var(--navy-2);}
+
+  .activities{
+    list-style:none;
+    margin:0 0 18px;
+    padding:0;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+  }
+  .activity{
+    font-size:14px;
+    line-height:1.55;
+    color:var(--ink);
+    padding-left:20px;
+    position:relative;
+  }
+  .activity::before{
+    content:"";
+    position:absolute;
+    left:0; top:8px;
+    width:6px; height:6px;
+    border-radius:50%;
+    background:var(--gold);
+  }
+  .activity a{
+    color:var(--navy-2);
+    font-weight:600;
+    text-decoration:underline;
+    text-decoration-color:var(--gold-light);
+    text-underline-offset:2px;
+  }
+  .activity a:hover{ text-decoration-color:var(--navy-2); }
+
+  /* BOTÕES */
+  .resources{
+    display:flex; flex-wrap:wrap; gap:8px;
+    margin-bottom:18px;
+  }
+  .res-btn{
+    display:inline-flex; align-items:center; gap:6px;
+    font-size:12.5px;
+    font-weight:600;
+    color:var(--navy);
+    background:var(--cream);
+    border:1px solid var(--gold-light);
+    padding:9px 15px;
+    border-radius:999px;
+    text-decoration:none;
+    transition:background .2s ease, transform .15s ease;
+  }
+  .res-btn:hover{ background:var(--gold-light); transform:translateY(-1px); }
+
+  /* CHECKLIST */
+  .checklist{
+    background:var(--cream);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:14px 16px;
+  }
+  .checklist-title{
+    font-size:11.5px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--muted);
+    font-weight:700;
+    margin:0 0 10px;
+  }
+  .check-item{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding:6px 0;
+    cursor:pointer;
+    font-size:14px;
+    user-select:none;
+  }
+  .check-item input{
+    appearance:none;
+    -webkit-appearance:none;
+    width:19px; height:19px;
+    border-radius:6px;
+    border:2px solid var(--gold);
+    background:#fff;
+    flex-shrink:0;
+    display:grid;
+    place-content:center;
+    cursor:pointer;
+    transition:background .15s ease;
+  }
+  .check-item input::before{
+    content:"";
+    width:10px; height:10px;
+    transform:scale(0);
+    transition:transform .12s ease;
+    box-shadow:inset 1em 1em var(--paper);
+    clip-path:polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 45% 62%);
+  }
+  .check-item input:checked{ background:var(--navy); border-color:var(--navy); }
+  .check-item input:checked::before{ transform:scale(1); }
+  .check-item span.done{ color:var(--muted); text-decoration:line-through; }
+
+  .whatsapp-note{
+    margin-top:16px;
+    font-size:13px;
+    color:var(--navy-2);
+    background:#eef4ee;
+    border:1px solid #cfe3cf;
+    border-radius:12px;
+    padding:10px 14px;
+    display:flex;
+    align-items:center;
+    gap:8px;
+  }
+  .whatsapp-note a{ font-weight:700; color:#1f7a4d; text-decoration:underline;}
+
+  /* ==========================================================================
+     RODAPÉ
+     ========================================================================== */
+  footer{
+    max-width:700px;
+    margin:10px auto 60px;
+    padding:0 24px;
+    text-align:center;
+  }
+  .cta-whatsapp{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    background:var(--navy);
+    color:#fff;
+    padding:14px 26px;
+    border-radius:999px;
+    text-decoration:none;
+    font-weight:700;
+    font-size:14.5px;
+    box-shadow:var(--shadow);
+    border:1px solid var(--gold);
+  }
+  .cta-whatsapp:hover{ background:var(--navy-2); }
+  .motivation{
+    margin-top:30px;
+    font-family:'Playfair Display', serif;
+    font-size:19px;
+    color:var(--navy);
+    line-height:1.5;
+  }
+  .motivation em{ color:var(--gold); font-style:normal; font-weight:700;}
+  .footer-brand{
+    margin-top:26px;
+    font-size:11px;
+    letter-spacing:0.18em;
+    text-transform:uppercase;
+    color:var(--muted);
+  }
+
+  @media print{
+    .cta-whatsapp, .res-btn{ box-shadow:none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============================================================ -->
+<!-- CABEÇALHO -->
+<!-- ============================================================ -->
+<header class="hero">
+  <div class="brand-eyebrow">Study Plan</div>
+  <h1 class="brand-name">English Path</h1>
+  <div class="brand-by">by Teacher Cecília</div>
+  <div class="brand-tagline">Seu caminho para falar inglês</div>
+  <div class="hero-divider"></div>
+  <p class="hero-plan-title">Week 2 · The World of English</p>
+  <div class="hero-meta">
+    <span class="pill">📅 <strong>5 dias</strong> de prática</span>
+    <span class="pill">⏱️ <strong>10–15 min</strong> por dia</span>
+    <span class="pill">🎯 Nível <strong>A1</strong></span>
+  </div>
+</header>
+
+<!-- ============================================================ -->
+<!-- LIBRARY — Your Learning Journey -->
+<!-- Para adicionar uma nova semana: edite apenas o array "weeks" no <script>. -->
+<!-- ============================================================ -->
+<div class="library-wrap">
+  <div class="library-card-outer">
+    <p class="library-eyebrow">Study Plan Library</p>
+    <h2 class="library-title">📚 Your Learning Journey</h2>
+    <div class="library-grid" id="libraryGrid"><!-- gerado via JS --></div>
+  </div>
+</div>
+
+<!-- Barra de progresso (calculada automaticamente pelo JS) -->
+<div class="progress-wrap">
+  <div class="progress-card">
+    <span class="progress-label">Seu progresso</span>
+    <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+    <span class="progress-count" id="progressCount">0/0</span>
+  </div>
+</div>
+
+<p class="intro">
+  Este plano foi criado <b>exclusivamente</b> a partir do que você estudou na última aula:
+  vocabulário moderno (<b>home office, reality show, download...</b>), os <b>12 países</b> da aula,
+  a pergunta <b>"Where are you from? / I'm from..."</b>, o verbo <b>to be</b> com pronomes e
+  contrações, e o diálogo de apresentação. Nenhum conteúdo novo será apresentado — apenas prática leve e diária.
+</p>
+
+<main class="path">
+
+  <!-- ============================================================ -->
+  <!-- DIA 1 — Listening + Speaking -->
+  <!-- ============================================================ -->
+  <section class="day-card">
+    <div class="day-marker">1</div>
+    <div class="day-head">
+      <div class="day-title-group">
+        <div class="day-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#0c1b3a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+        </div>
+        <div>
+          <p class="day-name">Day 1</p>
+          <div class="day-focus">Foco: Listening + Speaking</div>
+        </div>
+      </div>
+      <span class="day-time">⏱ 15 min</span>
+    </div>
+
+    <p class="day-objective">
+      <b>Objetivo:</b> entender o vídeo usado na aula e praticar a pergunta
+      "Where are you from?" / "I'm from ___".
+    </p>
+
+    <ul class="activities">
+      <li class="activity">🎥 Assista de novo ao <a data-link="youtubeClass" href="#" target="_blank" rel="noopener">vídeo usado na aula</a>. <b>Missão:</b> diga em voz alta os 3 países que você ouvir.</li>
+      <li class="activity">🎧 Ouça o diálogo <a data-link="britishCouncilListening" href="#" target="_blank" rel="noopener">"Introducing a friend"</a>, do British Council. <b>Missão:</b> conte quantas vezes você ouve "Nice to meet you".</li>
+      <li class="activity">Diga em voz alta, para o seu próprio país: "Where are you from? I'm from ___."</li>
+      <li class="activity">🎤 <b>Speaking:</b> grave um áudio de 20 segundos dizendo: <i>"Where are you from? I'm from Brazil."</i></li>
+    </ul>
+
+    <div class="resources">
+      <a class="res-btn" data-link="youtubeClass" href="#" target="_blank" rel="noopener">🎥 Watch the Video</a>
+      <a class="res-btn" data-link="britishCouncilListening" href="#" target="_blank" rel="noopener">🎧 Listening Practice</a>
+    </div>
+
+    <div class="checklist">
+      <p class="checklist-title">Checklist de hoje</p>
+      <label class="check-item"><input type="checkbox" data-day="1"><span>Assisti ao vídeo da aula e disse os países que ouvi</span></label>
+      <label class="check-item"><input type="checkbox" data-day="1"><span>Ouvi o diálogo do British Council e contei "Nice to meet you"</span></label>
+      <label class="check-item"><input type="checkbox" data-day="1"><span>Pratiquei "Where are you from? / I'm from..."</span></label>
+      <label class="check-item"><input type="checkbox" data-day="1"><span>Gravei e enviei meu áudio</span></label>
+      <label class="check-item"><input type="checkbox" data-day="1"><span>Finalizei o estudo de hoje</span></label>
+    </div>
+
+    <div class="whatsapp-note">
+      💬 Envie seu áudio para a Teacher Cecília: <a data-link="whatsapp" href="#" target="_blank" rel="noopener">wa.me/5582988934523</a>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- DIA 2 — Reading -->
+  <!-- ============================================================ -->
+  <section class="day-card">
+    <div class="day-marker">2</div>
+    <div class="day-head">
+      <div class="day-title-group">
+        <div class="day-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#0c1b3a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        </div>
+        <div>
+          <p class="day-name">Day 2</p>
+          <div class="day-focus">Foco: Reading</div>
+        </div>
+      </div>
+      <span class="day-time">⏱ 10 min</span>
+    </div>
+
+    <p class="day-objective">
+      <b>Objetivo:</b> ler o diálogo de apresentação da aula e revisar o vocabulário moderno
+      estudado (home office, reality show, download...).
+    </p>
+
+    <ul class="activities">
+      <li class="activity">📖 Leia o diálogo abaixo em voz alta (já está pronto — é só ler):</li>
+    </ul>
+
+    <!-- Texto de leitura pronto: reaproveita o estilo do .checklist, sem CSS novo -->
+    <div class="checklist">
+      <p class="checklist-title">Reading — Meeting Someone New</p>
+      <p class="day-objective" style="margin:0;">
+        A: Hi! What's your name?<br>
+        B: My name is Anna. What's your name?<br>
+        A: I'm Tom. Nice to meet you!<br>
+        B: Nice to meet you too. Where are you from?<br>
+        A: I'm from Brazil. And you?<br>
+        B: I'm from Canada.<br>
+        A: Oh, Canada is beautiful!<br>
+        B: Thank you! Brazil is nice too. See you later!<br>
+        A: Bye!
+      </p>
+    </div>
+
+    <ul class="activities" style="margin-top:14px;">
+      <li class="activity">📖 Leia as definições de <a data-link="cambridgeHomeOffice" href="#" target="_blank" rel="noopener">"home office"</a> e <a data-link="cambridgeRealityShow" href="#" target="_blank" rel="noopener">"reality show"</a> no Cambridge Dictionary.</li>
+      <li class="activity">Releia as 9 palavras da aula e diga a categoria de cada uma: Technology, Beauty &amp; Fashion, Music &amp; TV, Sports &amp; Fitness, Business.</li>
+    </ul>
+
+    <div class="resources">
+      <a class="res-btn" data-link="cambridgeHomeOffice" href="#" target="_blank" rel="noopener">📖 Cambridge: home office</a>
+      <a class="res-btn" data-link="cambridgeRealityShow" href="#" target="_blank" rel="noopener">📖 Cambridge: reality show</a>
+    </div>
+
+    <div class="checklist">
+      <p class="checklist-title">Checklist de hoje</p>
+      <label class="check-item"><input type="checkbox" data-day="2"><span>Li o diálogo "Meeting Someone New" em voz alta</span></label>
+      <label class="check-item"><input type="checkbox" data-day="2"><span>Li as definições no Cambridge Dictionary</span></label>
+      <label class="check-item"><input type="checkbox" data-day="2"><span>Categorizei as 9 palavras da aula</span></label>
+      <label class="check-item"><input type="checkbox" data-day="2"><span>Finalizei o estudo de hoje</span></label>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- DIA 3 — Writing -->
+  <!-- ============================================================ -->
+  <section class="day-card">
+    <div class="day-marker">3</div>
+    <div class="day-head">
+      <div class="day-title-group">
+        <div class="day-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#0c1b3a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+        </div>
+        <div>
+          <p class="day-name">Day 3</p>
+          <div class="day-focus">Foco: Writing</div>
+        </div>
+      </div>
+      <span class="day-time">⏱ 15 min</span>
+    </div>
+
+    <p class="day-objective">
+      <b>Objetivo:</b> escrever frases usando o verbo <b>to be</b> com pronomes e contrações, e
+      descrever uma pessoa famosa.
+    </p>
+
+    <ul class="activities">
+      <li class="activity">✍️ Complete sobre você (exercício pronto — é só escrever):</li>
+    </ul>
+
+    <div class="checklist">
+      <p class="checklist-title">Writing — Complete about yourself</p>
+      <p class="day-objective" style="margin:0;">
+        I'm ______. I'm from ______. I'm a ______.
+      </p>
+    </div>
+
+    <ul class="activities" style="margin-top:14px;">
+      <li class="activity">✍️ Reescreva a frase usando um pronome e a contração certa:</li>
+    </ul>
+
+    <div class="checklist">
+      <p class="checklist-title">Writing — Rewrite with a pronoun + contraction</p>
+      <p class="day-objective" style="margin:0;">
+        Mike and Paul are from Canada. → ______________________________
+      </p>
+    </div>
+
+    <ul class="activities" style="margin-top:14px;">
+      <li class="activity">✍️ Escreva 2 frases sobre uma pessoa famosa que você gosta, como no exemplo da aula: <i>"He's Bill Gates. He's from the USA."</i></li>
+      <li class="activity">🃏 Revise no <a data-link="quizletWhereFrom" href="#" target="_blank" rel="noopener">Quizlet "Where are you from?"</a>.</li>
+    </ul>
+
+    <div class="resources">
+      <a class="res-btn" data-link="quizletWhereFrom" href="#" target="_blank" rel="noopener">🃏 Quizlet</a>
+    </div>
+
+    <div class="checklist">
+      <p class="checklist-title">Checklist de hoje</p>
+      <label class="check-item"><input type="checkbox" data-day="3"><span>Completei as frases sobre mim</span></label>
+      <label class="check-item"><input type="checkbox" data-day="3"><span>Reescrevi a frase com pronome + contração</span></label>
+      <label class="check-item"><input type="checkbox" data-day="3"><span>Escrevi 2 frases sobre uma pessoa famosa</span></label>
+      <label class="check-item"><input type="checkbox" data-day="3"><span>Revisei no Quizlet</span></label>
+      <label class="check-item"><input type="checkbox" data-day="3"><span>Finalizei o estudo de hoje</span></label>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- DIA 4 — Speaking + Pronunciation -->
+  <!-- ============================================================ -->
+  <section class="day-card">
+    <div class="day-marker">4</div>
+    <div class="day-head">
+      <div class="day-title-group">
+        <div class="day-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#0c1b3a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/></svg>
+        </div>
+        <div>
+          <p class="day-name">Day 4</p>
+          <div class="day-focus">Foco: Speaking + Pronunciation</div>
+        </div>
+      </div>
+      <span class="day-time">⏱ 15 min</span>
+    </div>
+
+    <p class="day-objective">
+      <b>Objetivo:</b> praticar a pronúncia de "nice to meet you", "beautiful" e "thank you", e
+      repetir o diálogo completo de apresentação da aula.
+    </p>
+
+    <ul class="activities">
+      <li class="activity">🔊 Ouça a pronúncia de <a data-link="youglishNiceToMeetYou" href="#" target="_blank" rel="noopener">"nice to meet you"</a> e <a data-link="youglishBeautiful" href="#" target="_blank" rel="noopener">"beautiful"</a> no YouGlish, e de <a data-link="forvoThankYou" href="#" target="_blank" rel="noopener">"thank you"</a> no Forvo.</li>
+      <li class="activity">🗣️ Pratique em voz alta o diálogo completo, mudando nome e país: <i>"Hi! What's your name? / My name is ___. / I'm ___. Nice to meet you! / Nice to meet you too. / Where are you from? / I'm from ___. And you? / I'm from ___. / Oh, ___ is beautiful! / Thank you! ___ is nice too. / See you later! / Bye!"</i></li>
+      <li class="activity">🎤 <b>Speaking:</b> grave um áudio de 30 segundos fazendo o diálogo completo com seu nome e país verdadeiros.</li>
+    </ul>
+
+    <div class="resources">
+      <a class="res-btn" data-link="youglishNiceToMeetYou" href="#" target="_blank" rel="noopener">🔊 YouGlish: nice to meet you</a>
+      <a class="res-btn" data-link="youglishBeautiful" href="#" target="_blank" rel="noopener">🔊 YouGlish: beautiful</a>
+      <a class="res-btn" data-link="forvoThankYou" href="#" target="_blank" rel="noopener">🔊 Forvo: thank you</a>
+    </div>
+
+    <div class="checklist">
+      <p class="checklist-title">Checklist de hoje</p>
+      <label class="check-item"><input type="checkbox" data-day="4"><span>Ouvi a pronúncia no YouGlish e no Forvo</span></label>
+      <label class="check-item"><input type="checkbox" data-day="4"><span>Pratiquei o diálogo completo em voz alta</span></label>
+      <label class="check-item"><input type="checkbox" data-day="4"><span>Gravei e enviei meu áudio</span></label>
+      <label class="check-item"><input type="checkbox" data-day="4"><span>Finalizei o estudo de hoje</span></label>
+    </div>
+
+    <div class="whatsapp-note">
+      💬 Envie seu áudio para a Teacher Cecília: <a data-link="whatsapp" href="#" target="_blank" rel="noopener">wa.me/5582988934523</a>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- DIA 5 — Review -->
+  <!-- ============================================================ -->
+  <section class="day-card">
+    <div class="day-marker finish">5</div>
+    <div class="day-head">
+      <div class="day-title-group">
+        <div class="day-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#0c1b3a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.9 6.3 6.9.9-5 4.9 1.2 6.9L12 17.8 5.9 21l1.2-6.9-5-4.9 6.9-.9L12 2z"/></svg>
+        </div>
+        <div>
+          <p class="day-name">Day 5</p>
+          <div class="day-focus">Revisão geral · todas as habilidades</div>
+        </div>
+      </div>
+      <span class="day-time">⏱ 15 min</span>
+    </div>
+
+    <p class="day-objective">
+      <b>Objetivo:</b> revisar os países, o verbo to be e o diálogo praticados durante a semana.
+    </p>
+
+    <ul class="activities">
+      <li class="activity">🧩 Jogue o Wordwall <a data-link="wordwallCountries" href="#" target="_blank" rel="noopener">"Countries and Nationalities"</a>.</li>
+      <li class="activity">🎮 Jogue o Wordwall <a data-link="wordwallToBe" href="#" target="_blank" rel="noopener">"Verb To Be Affirmative + Contractions"</a>.</li>
+      <li class="activity">🃏 Revise os flashcards no <a data-link="quizletWhereFrom" href="#" target="_blank" rel="noopener">Quizlet</a>.</li>
+      <li class="activity">📝 Autoavaliação: complete a frase — <i>"Esta semana, o que ficou mais fácil para mim foi ___. O que eu ainda quero praticar é ___."</i></li>
+      <li class="activity">🎤 <b>Speaking final:</b> grave um áudio se apresentando (nome + país) e descrevendo uma pessoa famosa, e compartilhe no grupo da turma.</li>
+    </ul>
+
+    <div class="resources">
+      <a class="res-btn" data-link="wordwallCountries" href="#" target="_blank" rel="noopener">🧩 Wordwall: Countries</a>
+      <a class="res-btn" data-link="wordwallToBe" href="#" target="_blank" rel="noopener">🎮 Wordwall: To Be</a>
+      <a class="res-btn" data-link="quizletWhereFrom" href="#" target="_blank" rel="noopener">🃏 Quizlet</a>
+    </div>
+
+    <div class="checklist">
+      <p class="checklist-title">Checklist de hoje</p>
+      <label class="check-item"><input type="checkbox" data-day="5"><span>Joguei o Wordwall de países</span></label>
+      <label class="check-item"><input type="checkbox" data-day="5"><span>Joguei o Wordwall do verbo to be</span></label>
+      <label class="check-item"><input type="checkbox" data-day="5"><span>Revisei os flashcards no Quizlet</span></label>
+      <label class="check-item"><input type="checkbox" data-day="5"><span>Fiz minha autoavaliação</span></label>
+      <label class="check-item"><input type="checkbox" data-day="5"><span>Gravei e compartilhei meu áudio final</span></label>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================================================ -->
+<!-- FOOTER -->
+<!-- ============================================================ -->
+<footer>
+  <p style="font-size:14px; color:var(--muted); margin:0 0 16px;">
+    Ficou alguma pergunta sobre a aula, o homework ou este Study Plan?
+  </p>
+  <a class="cta-whatsapp" data-link="whatsapp" href="#" target="_blank" rel="noopener">💬 Fale com a Teacher Cecília</a>
+  <!-- Atualizar semanalmente: frase motivacional diferente a cada semana -->
+  <p class="motivation">
+    Cada país, cada frase, cada palavra nova<br>
+    é <em>um passo a mais</em> no seu English Path.<br>
+    Vamos juntos! 💙
+  </p>
+  <div class="footer-brand">English Path · by Teacher Cecília</div>
+</footer>
+
+<script>
+  /* ==========================================================================
+     LIBRARY — "Your Learning Journey"
+     Para adicionar uma nova semana, acrescente um item neste array.
+     status: "completed" | "current" | "locked"
+     url: link do Study Plan daquela semana (null se ainda não existir)
+     ========================================================================== */
+  const weeks = [
+    { number: 1, title: "Greetings & Classroom Language", status: "completed", url: "https://englishpath-studyplan-week1.netlify.app/" },
+    { number: 2, title: "The World of English",            status: "current",   url: "study-plan-week2.html" },
+    { number: 3, title: "Coming Next Week",                 status: "locked",    url: null },
+    { number: 4, title: "Coming Soon",                      status: "locked",    url: null },
+    { number: 5, title: "Coming Soon",                      status: "locked",    url: null }
+  ];
+
+  const statusConfig = {
+    completed: { icon: "✅", label: "Review available", cssClass: "lib-completed" },
+    current:   { icon: "⭐", label: "Current Week",      cssClass: "lib-current"   },
+    locked:    { icon: "🔒", label: "Coming Soon",        cssClass: "lib-locked"    }
+  };
+
+  const libraryGrid = document.getElementById('libraryGrid');
+  weeks.forEach(week => {
+    const cfg = statusConfig[week.status];
+    const isClickable = week.status !== 'locked' && week.url;
+    const el = document.createElement(isClickable ? 'a' : 'div');
+    el.className = 'lib-card ' + cfg.cssClass;
+    if (isClickable) el.setAttribute('href', week.url);
+    el.innerHTML =
+      '<div class="lib-badge">' + cfg.icon + '</div>' +
+      '<p class="lib-week">Week ' + week.number + '</p>' +
+      '<p class="lib-title">' + week.title + '</p>' +
+      '<p class="lib-status">' + cfg.label + '</p>';
+    libraryGrid.appendChild(el);
+  });
+
+  /* ==========================================================================
+     LINKS
+     Único lugar do código onde os links devem ser editados toda semana.
+     ========================================================================== */
+  const links = {
+    youtubeClass:            "https://www.youtube.com/watch?v=lb9A3Qvidds",
+    britishCouncilListening: "https://learnenglishteens.britishcouncil.org/skills/listening/a1-listening/introducing-friend",
+    cambridgeHomeOffice:     "https://dictionary.cambridge.org/dictionary/english/home-office",
+    cambridgeRealityShow:    "https://dictionary.cambridge.org/dictionary/english/reality-show",
+    wordwallCountries:       "https://wordwall.net/resource/4462477/countries-and-nationalities",
+    wordwallToBe:            "https://wordwall.net/resource/11283225/verb-to-be-affirmative-contractions",
+    quizletWhereFrom:        "https://quizlet.com/429467962/where-are-you-from-flash-cards/",
+    youglishNiceToMeetYou:   "https://youglish.com/pronounce/nice%20to%20meet%20you/english",
+    youglishBeautiful:       "https://youglish.com/pronounce/beautiful/english",
+    forvoThankYou:           "https://forvo.com/word/thank_you/",
+    whatsapp:                "https://wa.me/5582988934523"
+  };
+
+  document.querySelectorAll('[data-link]').forEach(el => {
+    const key = el.getAttribute('data-link');
+    if (links[key]) {
+      el.setAttribute('href', links[key]);
+    }
+  });
+
+  /* ==========================================================================
+     CHECKLIST
+     ========================================================================== */
+  const boxes = document.querySelectorAll('.check-item input[type="checkbox"]');
+  const fill = document.getElementById('progressFill');
+  const count = document.getElementById('progressCount');
+
+  function updateProgress(){
+    const total = boxes.length;
+    const done = Array.from(boxes).filter(b => b.checked).length;
+    fill.style.width = total ? (done/total*100) + '%' : '0%';
+    count.textContent = done + '/' + total;
+  }
+
+  boxes.forEach(box => {
+    box.addEventListener('change', () => {
+      const label = box.nextElementSibling;
+      if(label) label.classList.toggle('done', box.checked);
+      updateProgress();
+    });
+  });
+
+  updateProgress();
+</script>
+
+</body>
+</html>
